@@ -18,5 +18,5 @@ export const doStuffByTimeout = (callback: () => void, timeout: number) => {
 };
 
 export const doStuffByInterval = (callback: () => void, interval: number) => {
-  setInterval(callback, interval);
+  return setInterval(callback, interval);
 };
